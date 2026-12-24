@@ -1,4 +1,4 @@
-# Aplikasi Pencatat Lari
+# Aplikasi Pencatat Lari | CatatLari
 
 Aplikasi pencatat aktivitas lari berbasis mobile yang dikembangkan untuk tugas mata kuliah Pemrograman Mobile.
 
